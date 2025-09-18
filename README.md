@@ -1,6 +1,6 @@
-# Standardized Logging Checker
+# Spring Auto Logging
 
-A comprehensive Spring Boot library that enforces standardized logging across microservices using three complementary approaches: annotation-driven logging, automatic component logging, and compile-time validation.
+A comprehensive Spring Boot library for automatic method logging using AOP. Provides annotation-driven logging with standardized formats and correlation ID support.
 
 ## Table of Contents
 
@@ -43,7 +43,7 @@ A comprehensive Spring Boot library that enforces standardized logging across mi
 ```xml
 <dependency>
     <groupId>com.company.logging</groupId>
-    <artifactId>standardized-logging-checker</artifactId>
+    <artifactId>spring-auto-logging</artifactId>
     <version>1.0.0</version>
 </dependency>
 ```
@@ -83,7 +83,7 @@ That's it! Your service methods will now have standardized logging.
 
 ```bash
 git clone <repository-url>
-cd standardized-logging-checker
+cd spring-auto-logging
 mvn clean install
 ```
 
@@ -100,7 +100,7 @@ mvn test
 ```xml
 <dependency>
     <groupId>com.company.logging</groupId>
-    <artifactId>standardized-logging-checker</artifactId>
+    <artifactId>spring-auto-logging</artifactId>
     <version>1.0.0</version>
 </dependency>
 ```
@@ -415,7 +415,7 @@ public class MyServiceLoggingTest {
 ```xml
 <dependency>
     <groupId>com.company.logging</groupId>
-    <artifactId>standardized-logging-checker</artifactId>
+    <artifactId>spring-auto-logging</artifactId>
     <version>1.0.0</version>
 </dependency>
 ```
@@ -606,7 +606,7 @@ To contribute to this library:
 
 ```bash
 git clone <repository-url>
-cd standardized-logging-checker
+cd spring-auto-logging
 mvn clean install
 ```
 

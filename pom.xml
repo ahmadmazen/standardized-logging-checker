@@ -6,12 +6,12 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.company.logging</groupId>
-    <artifactId>standardized-logging-checker</artifactId>
+    <artifactId>spring-auto-logging</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>Standardized Logging Spring Boot Checker</name>
-    <description>A Spring Boot library for enforcing standardized logging across microservices</description>
+    <name>Spring Auto Logging</name>
+    <description>A Spring Boot library for automatic method logging using AOP</description>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>

@@ -169,7 +169,7 @@ src/
 ```xml
 <dependency>
     <groupId>com.company.logging</groupId>
-    <artifactId>standardized-logging-checker</artifactId>
+    <artifactId>spring-auto-logging</artifactId>
     <version>1.0.0</version>
 </dependency>
 ```
