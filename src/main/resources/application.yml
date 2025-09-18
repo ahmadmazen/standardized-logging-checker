@@ -1,0 +1,91 @@
+# Standardized Logging Starter Configuration
+standardized:
+  logging:
+    # === Core Logging Control ===
+    # Enable/disable the entire logging checker
+    enabled: true
+    
+    # Enable automatic logging for Spring components
+    auto-log-components: true
+    
+    # Skip getter/setter methods in automatic logging
+    skip-getters-setters: true
+    
+    # Log method arguments
+    log-arguments: true
+    
+    # Log method results
+    log-results: true
+    
+    # Log execution time
+    log-execution-time: true
+    
+    # Maximum length for logged arguments and results
+    max-log-length: 500
+    
+    # === Advanced Auto-Logging Control ===
+    
+    # Skip methods in classes that already have a Logger field (traditional)
+    skip-methods-with-logger-field: true
+    
+    # Skip methods in classes annotated with @Slf4j (modern Lombok approach)
+    skip-methods-with-slf4j-annotation: true
+    
+    # Method name patterns to exclude from auto-logging (supports wildcards)
+    exclude-method-patterns:
+      - "get*"
+      - "set*" 
+      - "is*"
+      - "has*"
+      - "toString"
+      - "hashCode"
+      - "equals"
+    
+    # Class name patterns to exclude from auto-logging (supports wildcards)
+    exclude-class-patterns:
+      - "*Legacy*"
+      - "*Old*"
+      - "*Deprecated*"
+    
+    # Package patterns to INCLUDE in auto-logging (if empty, includes all)
+    include-packages:
+      # - "com.company.service.new.*"    # Uncomment to include only new services
+      # - "com.company.controller.*"     # Uncomment to include controllers
+    
+    # Package patterns to EXCLUDE from auto-logging
+    exclude-packages:
+      - "*.test.*"
+      - "*.legacy.*" 
+      - "*.deprecated.*"
+    
+    # Enable smart detection of existing manual logging
+    enable-manual-logging-detection: true
+    
+    # Log level for migration warnings when manual logging is detected
+    manual-logging-warning-level: "DEBUG"
+    
+    # === Compile-Time Validation ===
+    
+    # Enable compile-time logging validation (requires Checkstyle setup)
+    enable-compile-time-validation: false
+    
+    # Patterns to include in compile-time validation
+    include-patterns:
+      - ".*\\.service\\..*"
+      - ".*\\.controller\\..*"
+      - ".*\\.component\\..*"
+    
+    # Patterns to exclude from compile-time validation
+    exclude-patterns:
+      - ".*Test.*"
+      - ".*\\.test\\..*"
+      - ".*\\.config\\..*"
+
+# Logging configuration for better visibility
+logging:
+  level:
+    com.company.logging: DEBUG
+    root: INFO
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level [%X{correlationId:-}] %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level [%X{correlationId:-}] %logger{36} - %msg%n"
